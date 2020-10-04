@@ -16,3 +16,6 @@ Welcome to the TUKUBA_2021 wiki!
 
 ## software/px4
 [9/26時点でのpx4とnavigatio stackの動かし方(要修正)](https://github.com/MMM-lab/TUKUBA_2021/wiki/9-26%E6%99%82%E7%82%B9%E3%81%A7%E3%81%AEpx4%E3%81%A8navigatio-stack%E3%81%AE%E5%8B%95%E3%81%8B%E3%81%97%E6%96%B9(%E8%A6%81%E4%BF%AE%E6%AD%A3))
+
+## software/control
+[PID制御と限界感度法](https://github.com/MMM-lab/TUKUBA_2021/wiki/PID%E5%88%B6%E5%BE%A1%E3%81%A8%E9%99%90%E7%95%8C%E6%84%9F%E5%BA%A6%E6%B3%95)
