@@ -23,7 +23,7 @@ $ sudo apt install librealsense2-dkms librealsense2-utils librealsense2-dev
 $ realsense-viewer
 ```
 
-**3** 部屋を歩き回った結果はこんな感じ↓　なかなかいい感じにオドメトリできてる．左上のrecordはbagファイルを作成してくれる．再生時は左上の'Add Source'からbagファイルを選択する．
+**3** 左上のrecordはbagファイルを作成してくれる．再生時は左上の'Add Source'からbagファイルを選択する．
 
 ### Rosで確認する場合
 
