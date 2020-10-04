@@ -20,9 +20,9 @@ rosrun px4_interface offb_node
 # 3
 再び新しくターミナルを開いて, MMM_px4にて以下を実行
 
-source Tools/setup_gazebo.bash $(pwd) $(pwd)/build/px4_sitl_default
-export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:$(pwd)
-export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:$(pwd)/Tools/sitl_gazebo
+source Tools/setup_gazebo.bash $(pwd) $(pwd)/build/px4_sitl_default  
+export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:$(pwd)  
+export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:$(pwd)/Tools/sitl_gazebo  
 
 MMM_px4/launchにて以下を実行
 
