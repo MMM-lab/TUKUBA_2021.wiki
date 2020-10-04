@@ -1,4 +1,4 @@
-### The TUKUBA_2021 wiki index
+### TUKUBA_2021 index
 
 ## software/ros
 ・[Intel RealSence](https://github.com/MMM-lab/TUKUBA_2021/wiki/Intel-RealSence)  
