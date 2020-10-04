@@ -32,9 +32,9 @@ roslaunch move_base.launch
 再び新しくターミナルを開いて, rvizを立ち上げて, 適当に2D Nav Goalを実行
 
 # v2
-roslaunch px4 mavros_posix_sitl.launch vehicle:=r1_rover
-pxh> commander arm
-roslaunch move_base.launch
-rosrun px4_interface odom_publisher
-rosrun mavros mavsys mode -c OFFBOARD
+roslaunch px4 mavros_posix_sitl.launch vehicle:=r1_rover  
+pxh> commander arm  
+roslaunch move_base.launch  
+rosrun px4_interface odom_publisher  
+rosrun mavros mavsys mode -c OFFBOARD  
 
