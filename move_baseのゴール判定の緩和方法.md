@@ -10,5 +10,5 @@ The tolerance in radians for the controller in yaw/rotation when achieving its g
 <name>/xy_goal_tolerance (double, default: 0.10)
 The tolerance in meters for the controller in the x & y distance when achieving a goal
 ```
-[]http://wiki.ros.org/move_base?action=AttachFile&do=get&target=overview_tf.png
+![]http://wiki.ros.org/move_base?action=AttachFile&do=get&target=overview_tf.png  
 http://wiki.ros.org/move_base
