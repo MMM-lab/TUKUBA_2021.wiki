@@ -19,4 +19,5 @@ If goal tolerance is latched, if the robot ever reaches the goal xy location it 
 ![navigation](http://wiki.ros.org/move_base?action=AttachFile&do=get&target=overview_tf.png)  
 
 ## 参考資料
-http://wiki.ros.org/base_local_planner
+http://wiki.ros.org/base_local_planner  
+https://sy-base.com/myrobotics/ros/ros-dwa-local-planner/
