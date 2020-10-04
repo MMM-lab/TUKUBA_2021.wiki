@@ -29,7 +29,7 @@ Welcome to the TUKUBA_2021 wiki!
 Twitterのアカウントはこちら  
 https://twitter.com/MMM_lab_TUKUBA
 
-共有場所はこちら  
+Twitter共有場所はこちら  
 https://tweetdeck.twitter.com/
 
 共有gmailはこちら  
