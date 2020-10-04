@@ -24,3 +24,13 @@ Welcome to the TUKUBA_2021 wiki!
 ## ros
 ・[ROS環境構築](https://github.com/MMM-lab/TUKUBA_2021/wiki/ROS%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)  
 ・[ROS概要](https://github.com/MMM-lab/TUKUBA_2021/wiki/ROS%E6%A6%82%E8%A6%81)
+
+## 情報共有場所
+Twitterのアカウントはこちら
+https://twitter.com/MMM_lab_TUKUBA
+
+共有場所はこちら
+https://tweetdeck.twitter.com/
+
+共有gmailはこちら
+https://groups.google.com/g/tukuba2021
