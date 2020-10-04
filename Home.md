@@ -19,3 +19,6 @@ Welcome to the TUKUBA_2021 wiki!
 
 ## software/control
 [PID制御と限界感度法](https://github.com/MMM-lab/TUKUBA_2021/wiki/PID%E5%88%B6%E5%BE%A1%E3%81%A8%E9%99%90%E7%95%8C%E6%84%9F%E5%BA%A6%E6%B3%95)
+
+## ros
+[ROS環境構築](https://github.com/MMM-lab/TUKUBA_2021/wiki/ROS%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
