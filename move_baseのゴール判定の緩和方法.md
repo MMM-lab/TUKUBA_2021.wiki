@@ -2,7 +2,7 @@
 
 # move_baseのゴール判定の緩和方法
 
-move_baseでは，ゴール位置とのxy方向の距離(半径？)がxy_goal_tolerance以下かつ姿勢yaw<yaw_goal_toleranceのときにゴール判定される．パラメータはbase_local_planner_params.yaml内で指定しないと反映できない(.launchでparam name='yaw_goal_tolerance' value ='xxx' とかではだめ)
+move_baseでは，ゴール位置とのxy方向の距離がxy_goal_toleranceかつ姿勢がyaw_goal_toleranceのときにゴール判定される．
 
 ```xml
 <name>/yaw_goal_tolerance (double, default: 0.05)
