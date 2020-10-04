@@ -11,4 +11,6 @@ The tolerance in radians for the controller in yaw/rotation when achieving its g
 The tolerance in meters for the controller in the x & y distance when achieving a goal
 ```
 ![navigation](http://wiki.ros.org/move_base?action=AttachFile&do=get&target=overview_tf.png)  
-http://wiki.ros.org/move_base
+
+## 参考資料
+http://wiki.ros.org/base_local_planner
