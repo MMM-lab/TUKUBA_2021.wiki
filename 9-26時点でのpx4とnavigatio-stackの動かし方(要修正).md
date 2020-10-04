@@ -5,17 +5,17 @@
 ## 1
 MMM_px4にて以下のコマンドを実行してgazoboを立ち上げる
 
-source Tools/setup_gazebo.bash $(pwd) $(pwd)/build/px4_sitl_default
-export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:$(pwd)
-export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:$(pwd)/Tools/sitl_gazebo
+source Tools/setup_gazebo.bash $(pwd) $(pwd)/build/px4_sitl_default  
+export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:$(pwd)  
+export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:$(pwd)/Tools/sitl_gazebo  
 roslaunch px4 mavros_posix_sitl.launch vehicle:=r1_rover
 
 ## 2
 新しくターミナルを開いて, workspaceにて以下のコマンドを実行
 
-source devel/setup.bash
-rosrun px4_interface odom_publisher 
-rosrun px4_interface offb_node 
+source devel/setup.bash  
+rosrun px4_interface odom_publisher    
+rosrun px4_interface offb_node   
 
 # 3
 再び新しくターミナルを開いて, MMM_px4にて以下を実行
