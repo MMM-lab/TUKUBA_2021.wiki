@@ -25,6 +25,9 @@ Welcome to the TUKUBA_2021 wiki!
 ・[ROS環境構築](https://github.com/MMM-lab/TUKUBA_2021/wiki/ROS%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)  
 ・[ROS概要](https://github.com/MMM-lab/TUKUBA_2021/wiki/ROS%E6%A6%82%E8%A6%81)
 
+## hardware
+・[ロータリーエンコーダについて](https://github.com/MMM-lab/TUKUBA_2021/wiki/%E3%83%AD%E3%83%BC%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
 ## 情報共有場所
 Twitterのアカウントはこちら  
 https://twitter.com/MMM_lab_TUKUBA
