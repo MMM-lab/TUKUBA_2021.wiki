@@ -8,7 +8,7 @@ https://www.mbed.com/en/
 
 ## Nclueo開発環境
 続いてmbed内のNUCLEO-F401RE のページ
-（https://os.mbed.com/platforms/ST-Nucleo-F401RE/） へ行き，“</> Open MbedCompiler”をクリックします．すると，開発環境のページに移動します．
+（https://os.mbed.com/platforms/ST-Nucleo-F401RE/ ） へ行き，“</> Open MbedCompiler”をクリックします．すると，開発環境のページに移動します．
 
 ## ST-Link driverのインストール(USB 経由でシリアル通信をする)
 NUCLEO ボードには，“ST-Link”という書き込み回路が含まれています．この ST-Linkを経由して，PC とシリアル通信をすることができます．ST-Link 経由でシリアル通信をするためには，PC に ST-Link のドライバをインストールする必要があります．
