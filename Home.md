@@ -28,6 +28,10 @@ Welcome to the TUKUBA_2021 wiki!
 ## hardware
 ・[ロータリーエンコーダについて](https://github.com/MMM-lab/TUKUBA_2021/wiki/%E3%83%AD%E3%83%BC%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
+## git 
+・[git submodule 削除](https://qiita.com/k_yamashita/items/040c04f8798d2384806e)  
+・[git submodule 削除](https://qiita.com/uegaki-masaaki/items/f6d625c92bb355ccc409)  
+
 ## 情報共有場所
 Twitterのアカウントはこちら  
 https://twitter.com/MMM_lab_TUKUBA
