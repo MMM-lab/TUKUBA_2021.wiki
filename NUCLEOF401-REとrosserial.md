@@ -70,6 +70,10 @@ rosrun rosserial_python serial_node.py /dev/ttyACM0
 ```
 rostopic echo chatter
 ```
+```
+rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[1.0, 0.0, 0.0]' '[0.0, 0.0, 0.0]'
+```
+
 ![](https://i.imgur.com/r2BUCyi.png)
 
 上記画面のように出力されればNUCLEOとROSの通信が成功
