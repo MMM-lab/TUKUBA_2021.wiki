@@ -73,7 +73,12 @@ rostopic echo chatter
 ```
 rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[1.0, 0.0, 0.0]' '[0.0, 0.0, 0.0]'
 ```
-
+```
+rosrun rotary_encoder cmdvel_cmdmotorspeed
+```
+```
+source devel/setup.bash
+```
 ![](https://i.imgur.com/r2BUCyi.png)
 
 上記画面のように出力されればNUCLEOとROSの通信が成功
