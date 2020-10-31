@@ -34,6 +34,7 @@ testは自分の好きなファイル名．このコマンドを実行したデ�
 ## 作成した地図の結果
 以下のサイトで今回作成したpgmファイルをpngに変換した結果.  
 
-![Screenshot from 2020-10-31 04-37-38](https://user-images.githubusercontent.com/52307432/97778198-f4cdea00-1bb8-11eb-9940-88f7912bc837.png)
+![test](https://user-images.githubusercontent.com/52307432/97778259-745bb900-1bb9-11eb-80b5-81730dee231f.png)
+
 
 きちんと地図が作成されている事が確認できる.
