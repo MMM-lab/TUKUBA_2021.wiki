@@ -14,6 +14,10 @@ roslaunch rplidar_map.launch
 ```
 roslaunch gmapping.launch
 ```
+
+この時地図が作成されていく様子を確認するためには, rvizの左下のaddボタンを押してBy topicのmapを追加する必要がある.  
+結果としては以下の画像のように出てくる.
+
 ## 作成してい地図を保存する
 ```
 rosrun map_server map_sarver -f test
