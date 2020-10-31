@@ -23,3 +23,4 @@
 ## ros
 ・[ROS環境構築](https://github.com/MMM-lab/TUKUBA_2021/wiki/ROS%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)  
 ・[ROS概要](https://github.com/MMM-lab/TUKUBA_2021/wiki/ROS%E6%A6%82%E8%A6%81)
+・[VMware上にUbuntuとROSの環境構築](https://github.com/MMM-lab/TUKUBA_2021/wiki/VMware%E4%B8%8A%E3%81%ABubuntu%E3%81%A8ROS%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
