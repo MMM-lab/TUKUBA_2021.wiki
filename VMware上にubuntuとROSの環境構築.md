@@ -1,0 +1,59 @@
+# VMwareのインストール
+https://qiita.com/iwa_gino/items/11aaffa9e49f2fc423d0
+
+# ubuntuのインストール
+https://qiita.com/iwa_gino/items/11aaffa9e49f2fc423d0
+
+# ROSの環境構築
+http://wiki.ros.org/melodic/Installation/Ubuntu
+
+## Step1
+```
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+```
+
+## Step2
+```
+sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+```
+
+## Step3
+```
+sudo apt update
+```
+
+## Step4
+```
+sudo apt install ros-melodic-desktop-full
+```
+
+## Step5
+```
+echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
+
+## Step6
+```
+source /opt/ros/melodic/setup.bash
+```
+
+## Step7
+```
+sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential
+```
+
+## Step8
+```
+sudo apt install python-rosdep
+```
+
+## Step9
+```
+rosdep update
+```
+
+## Step10
+```
+sudo rosdep init
+```
