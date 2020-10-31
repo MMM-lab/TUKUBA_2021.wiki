@@ -4,7 +4,9 @@
 ```
 sudo chmod 666 /dev/ttyUSB0
 ```
-# src下のlaunch内に移動してrplidar_map.launchを実行する
+# src下のlaunch内に移動してrplidar_map.launchを実行する 
+https://github.com/MMM-lab/TUKUBA_2021/blob/2D-Navigation_Stack/workspace/src/launch/rplidar_map.launch
+
 ```
 roslaunch rplidar_map.launch
 ```
