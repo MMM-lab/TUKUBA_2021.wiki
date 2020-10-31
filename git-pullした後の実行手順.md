@@ -40,3 +40,23 @@ ex)
 ```
 rosrun 2D_Navigation_Stack Key_telop.cpp
 ```
+
+## ROSの各種topic情報を見る
+topicの一覧
+```
+rostopic list
+```
+特定のトピックの値を見る
+rostopic echo /topic名
+
+ex)
+```
+rostopic echo /cmd_vel
+```
+特定のトピックの情報を見る
+rostopic info /topic名
+
+ex)
+```
+rostopic info /cmd_vel
+```
