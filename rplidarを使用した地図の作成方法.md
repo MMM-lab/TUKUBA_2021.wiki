@@ -15,6 +15,8 @@ roslaunch rplidar_map.launch
 ![Screenshot from 2020-10-31 04-14-39](https://user-images.githubusercontent.com/52307432/97778175-c2bc8800-1bb8-11eb-8cf2-536d49f0db21.png)
 
 # 次に点群情報を使用してgmappingを実行する
+https://github.com/MMM-lab/TUKUBA_2021/blob/2D-Navigation_Stack/workspace/src/launch/gmapping.launch
+
 ```
 roslaunch gmapping.launch
 ```
