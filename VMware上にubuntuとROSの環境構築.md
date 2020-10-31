@@ -1,7 +1,12 @@
 # VMwareのインストール
+基本的には以下のサイトに従って実行すれば良い.  
 https://qiita.com/iwa_gino/items/11aaffa9e49f2fc423d0
 
 # ubuntuのインストール
+以下のサイトからUbuntu18.04のISOイメージファイルをダウンロードする.  
+https://www.ubuntulinux.jp/products/JA-Localized/download
+
+再び以下のサイトに戻って, 2のUbuntuのインストールに従って実行する.  
 https://qiita.com/iwa_gino/items/11aaffa9e49f2fc423d0
 
 # ROSの環境構築
