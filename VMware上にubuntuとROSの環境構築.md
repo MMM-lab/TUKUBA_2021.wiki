@@ -10,7 +10,10 @@ https://www.ubuntulinux.jp/products/JA-Localized/download
 https://qiita.com/iwa_gino/items/11aaffa9e49f2fc423d0
 
 # ROSの環境構築
+以下のサイトを見ながらROSのインストールを行う.  
 http://wiki.ros.org/melodic/Installation/Ubuntu
+
+サイト内で必要なコマンドのみここでは抜粋した. 基本的にはこの通りターミナルに打っていけばインストール出来る.  
 
 ## Step1
 ```
