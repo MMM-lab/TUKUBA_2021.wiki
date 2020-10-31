@@ -1,5 +1,5 @@
 # rplidarをPCに接続する
-
+![S__13295618](https://user-images.githubusercontent.com/52307432/97778398-3ca14100-1bba-11eb-8ee8-62815baebb2a.jpg)
 # rplidarのUSBデバイス接続の権限を与える
 ```
 sudo chmod 666 /dev/ttyUSB0
