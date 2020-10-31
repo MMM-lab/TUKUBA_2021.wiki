@@ -37,6 +37,7 @@ Welcome to the TUKUBA_2021 wiki!
 ・[git pullした後の実行手順](https://github.com/MMM-lab/TUKUBA_2021/wiki/git-pull%E3%81%97%E3%81%9F%E5%BE%8C%E3%81%AE%E5%AE%9F%E8%A1%8C%E6%89%8B%E9%A0%86)  
 
 ## System Architecture
+・[System Architecture](https://github.com/MMM-lab/TUKUBA_2021/wiki/System-Architecture)
 
 ## 情報共有場所
 Twitterのアカウントはこちら  
