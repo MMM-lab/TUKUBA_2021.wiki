@@ -27,5 +27,5 @@ roslaunch 2D_Navigation_Stack wheel_robot_nav.launch
 
 ![Screenshot from 2020-10-31 07-03-15](https://user-images.githubusercontent.com/52307432/97781320-d1616a00-1bcd-11eb-8965-3148a702f7c6.png)
 
-## 2D nav goalでgoalを指定して動かしてみる
+## 2D Nav Goalでgoalを指定して動かしてみる
 ![Screenshot from 2020-10-31 07-04-12](https://user-images.githubusercontent.com/52307432/97781321-d1fa0080-1bcd-11eb-8f55-f8ede5835faa.png)
