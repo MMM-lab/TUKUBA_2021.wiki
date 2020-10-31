@@ -4,7 +4,7 @@
 ```
 sudo chmod 666 /dev/ttyUSB0
 ```
-## src下のlaunch内に移動してrplidar_map.launchを実行する
+# src下のlaunch内に移動してrplidar_map.launchを実行する
 ```
 roslaunch rplidar_map.launch
 ```
@@ -12,7 +12,7 @@ roslaunch rplidar_map.launch
 
 ![Screenshot from 2020-10-31 04-14-39](https://user-images.githubusercontent.com/52307432/97778175-c2bc8800-1bb8-11eb-8cf2-536d49f0db21.png)
 
-## 次に点群情報を使用してgmappingを実行する
+# 次に点群情報を使用してgmappingを実行する
 ```
 roslaunch gmapping.launch
 ```
@@ -22,7 +22,7 @@ roslaunch gmapping.launch
 
 ![Screenshot from 2020-10-31 04-31-44](https://user-images.githubusercontent.com/52307432/97778182-d23bd100-1bb8-11eb-980d-934c36044033.png)
 
-## 作成してい地図を保存する
+# 作成してい地図を保存する
 ```
 rosrun map_server map_sarver -f test
 ```
@@ -31,7 +31,7 @@ testは自分の好きなファイル名．このコマンドを実行したデ�
 
 ![Screenshot from 2020-10-31 04-37-38](https://user-images.githubusercontent.com/52307432/97778198-f4cdea00-1bb8-11eb-9940-88f7912bc837.png)
 
-## 作成した地図の結果
+# 作成した地図の結果
 以下のサイトで今回作成したpgmファイルをpngに変換した結果.  
 
 ![test](https://user-images.githubusercontent.com/52307432/97778259-745bb900-1bb9-11eb-80b5-81730dee231f.png)
