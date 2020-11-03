@@ -65,3 +65,26 @@ rosdep update
 ```
 sudo rosdep init
 ```
+
+# ROSの動作確認
+以下のコマンドを順に打ってROSの動作確認を行う
+
+## Step1
+```
+roscore
+```
+
+## Step2
+別のターミナルを開いて以下を実行
+
+```
+rosrun turtlesim turtlesim_node
+```
+## Step3
+別のターミナルを開いて以下を実行
+
+```
+rosrun turtlesim turtle_teleop_key
+```
+
+テンキーで適当に動かせればOK
