@@ -65,7 +65,7 @@ roscore
 sudo chmod a+rw /dev/ttyACM0
 ```
 ```
-rosrun rosserial_python serial_node.py /dev/ttyACM0
+rosrun rosserial_python serial_node.py /dev/ttyACM0 _baud:=115200
 ```
 ```
 rostopic echo chatter
