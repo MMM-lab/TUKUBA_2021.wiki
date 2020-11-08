@@ -39,6 +39,9 @@ Welcome to the TUKUBA_2021 wiki!
 ## System Architecture
 ・[System Architecture](https://github.com/MMM-lab/TUKUBA_2021/wiki/System-Architecture)
 
+## 活動記録
+・[TUKUBA2021活動記録](https://github.com/MMM-lab/TUKUBA_2021/wiki/TUKUBA2021%E6%B4%BB%E5%8B%95%E8%A8%98%E9%8C%B2)
+
 ## 情報共有場所
 Twitterのアカウントはこちら  
 https://twitter.com/MMM_lab_TUKUBA
