@@ -28,7 +28,7 @@ roslaunch gmapping.launch
 
 # 作成してい地図を保存する
 ```
-rosrun map_server map_sarver -f test
+rosrun map_server map_saver -f test
 ```
 testは自分の好きなファイル名．このコマンドを実行したディレクトリに保存される. 基本的にはsrc/maps下で実行する.  
 実行する事で, mapのpngファイルとyamlファイルが自動で生成される.
