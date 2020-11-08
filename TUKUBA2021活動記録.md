@@ -17,6 +17,7 @@
   - tfがおかしい
     - 静的tf https://ppdr.softether.net/ros-tf
     - 動的tf https://ppdr.softether.net/ros-tf2
+    - tfを中心にrobotモデルを見直す
 - 作業様子
 ![1](https://user-images.githubusercontent.com/52307432/98464817-b794d800-2208-11eb-80b2-329462b16e9f.png)
 ![3](https://user-images.githubusercontent.com/52307432/98464891-3a1d9780-2209-11eb-90af-b024223ffa6e.png)
