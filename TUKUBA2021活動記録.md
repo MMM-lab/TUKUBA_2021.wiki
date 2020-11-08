@@ -16,4 +16,4 @@
     - wrong ~~ msg何たらというエラーはwait_msをもう少し上げれば改善しそう(前そうであった)
 - 作業様子
 ![1](https://user-images.githubusercontent.com/52307432/98464817-b794d800-2208-11eb-80b2-329462b16e9f.png)
-![2](https://user-images.githubusercontent.com/52307432/98464818-b8c60500-2208-11eb-957a-5a6148ecafbd.png)
+![3](https://user-images.githubusercontent.com/52307432/98464891-3a1d9780-2209-11eb-90af-b024223ffa6e.png)
