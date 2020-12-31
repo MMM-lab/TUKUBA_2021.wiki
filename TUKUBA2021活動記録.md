@@ -20,4 +20,19 @@
     - tfを中心にrobotモデルを見直す
 - 作業様子
 ![1](https://user-images.githubusercontent.com/52307432/98464817-b794d800-2208-11eb-80b2-329462b16e9f.png)
+![3](https://user-images.githubusercontent.com/52307432/98464891-3a1d9780-2209-11eb-90af-b024223ffa6e.png)  
+
+# 第1回実証実験(2020 12/30, 12/31)
+
+- 出来た事
+  - 二号機作成完了
+  - ROS, NUCLEO間でモータを動かす
+  - モーターを回して, ロータリーエンコーダの取得, PID制御のコード作成
+  - rplidaerの/scanデータをNavihgaion Stackに反映
+- 出来ていない事または課題
+  - 新しいモータでrosserial通信
+　- 制御ゲイン決め
+- 作業様子
+![1](https://user-images.githubusercontent.com/52307432/98464817-b794d800-2208-11eb-80b2-329462b16e9f.png)
 ![3](https://user-images.githubusercontent.com/52307432/98464891-3a1d9780-2209-11eb-90af-b024223ffa6e.png)
+
