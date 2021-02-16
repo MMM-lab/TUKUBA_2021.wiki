@@ -11,5 +11,5 @@ $ sudo apt-get install ros-melodic-ddynamic-reconfigure
 $ sudo apt-get install ros-melodic-tf2-sensor-msgs
 $ sudo apt-get install ros-melodic-move-base
 $ sudo apt-get install -y ros-melodic-gmapping ros-melodic-amcl ros-melodic-map-server
-$ sudo apt-get install ros-indigo-dwa-local-planner
+$ sudo apt-get install ros-melodic-dwa-local-planner
 ```
